@@ -1,0 +1,74 @@
+name,company,year,kms_driven,fuel_type,transmission,owner,mileage,engine,power,seats,selling_price
+Maruti Swift Dzire VDI,Maruti,2014,145500,Diesel,Manual,First Owner,23.4,1248,74,5,350000
+BMW X1 sDrive20d,BMW,2011,49000,Diesel,Manual,First Owner,17.8,1995,177,5,850000
+Honda City 1.5 V MT,Honda,2006,87000,Petrol,Manual,Second Owner,17.7,1497,78,5,95000
+Hyundai i20 Sportz Diesel,Hyundai,2010,127000,Diesel,Manual,Second Owner,23.0,1396,90,5,180000
+Maruti Swift VXI,Maruti,2007,120000,Petrol,Manual,Third Owner,16.1,1298,88,5,85000
+Tata Indica Vista Aura,Tata,2012,100000,Diesel,Manual,First Owner,25.0,1405,70,5,95000
+Toyota Innova 2.5 VX,Toyota,2005,200000,Diesel,Manual,Fourth & Above Owner,11.4,2494,102,7,180000
+Maruti Swift Dzire VXI,Maruti,2012,60000,Petrol,Manual,First Owner,16.38,1197,84,5,280000
+BMW 5 Series 520d,BMW,2009,69000,Diesel,Automatic,Second Owner,18.9,1995,177,5,550000
+Honda City i VTEC CVT VX,Honda,2017,40000,Petrol,Automatic,First Owner,17.8,1497,119,5,750000
+Hyundai Creta 1.6 CRDi SX,Hyundai,2015,41000,Diesel,Manual,First Owner,19.67,1582,126,5,850000
+Maruti Baleno Delta 1.2,Maruti,2016,28000,Petrol,Manual,Second Owner,21.4,1197,84,5,420000
+Tata Nexon 1.2 Revotron XZ,Tata,2018,17000,Petrol,Manual,First Owner,17.57,1199,110,5,680000
+Ford EcoSport Titanium 1.5L,Ford,2014,36000,Diesel,Manual,Second Owner,22.7,1498,100,5,380000
+Volkswagen Polo Highline,Volkswagen,2014,33000,Petrol,Manual,Third Owner,16.47,1198,105,5,320000
+Maruti Alto 800 LXI,Maruti,2019,25000,Petrol,Manual,First Owner,22.05,796,48,4,280000
+Honda Amaze VX CVT,Honda,2020,15000,Petrol,Automatic,First Owner,18.6,1199,90,5,650000
+Hyundai Verna SX,Hyundai,2018,35000,Petrol,Manual,Second Owner,17.4,1591,123,5,650000
+Tata Harrier XZ Plus,Tata,2020,22000,Diesel,Manual,First Owner,16.35,1956,170,5,1350000
+Toyota Fortuner 4x2 AT,Toyota,2016,80000,Diesel,Automatic,First Owner,14.4,2755,174,7,1850000
+Maruti Wagon R LXI CNG,Maruti,2015,65000,CNG,Manual,Second Owner,26.6,998,68,5,280000
+Hyundai Grand i10 Sportz,Hyundai,2013,85000,Petrol,Manual,Third Owner,19.81,1197,83,5,220000
+Tata Tiago XZ Plus,Tata,2019,30000,Petrol,Manual,First Owner,23.84,1199,85,5,480000
+Ford Figo Titanium,Ford,2012,95000,Diesel,Manual,Fourth & Above Owner,20.0,1399,68,5,180000
+Volkswagen Vento Highline,Volkswagen,2011,78000,Diesel,Manual,Second Owner,16.09,1598,105,5,280000
+Mahindra Scorpio S10,Mahindra,2016,55000,Diesel,Manual,First Owner,15.4,2179,120,7,850000
+Renault Kwid RXT,Renault,2017,42000,Petrol,Manual,Second Owner,25.17,799,54,5,250000
+Nissan Micra XV,Nissan,2013,68000,Petrol,Manual,Third Owner,19.15,1198,76,5,180000
+Skoda Rapid Elegance,Skoda,2015,48000,Petrol,Manual,First Owner,16.51,1598,105,5,480000
+Audi A4 2.0 TDI,Audi,2012,75000,Diesel,Automatic,Second Owner,17.85,1968,143,5,750000
+Mercedes C-Class C220d,Mercedes,2017,35000,Diesel,Automatic,First Owner,17.4,2143,170,5,2400000
+Jaguar XE Pure,Jaguar,2018,28000,Diesel,Automatic,First Owner,16.14,1999,163,5,2200000
+Land Rover Discovery Sport,Land Rover,2016,45000,Diesel,Automatic,First Owner,13.9,1999,190,7,2600000
+Volvo XC60 D4,Volvo,2015,52000,Diesel,Automatic,Second Owner,16.5,1969,190,5,1650000
+Mini Cooper S,Mini,2014,38000,Petrol,Automatic,First Owner,16.35,1998,192,4,1200000
+Jeep Compass Limited,Jeep,2018,32000,Diesel,Manual,First Owner,17.1,1956,173,5,1350000
+Kia Seltos HTX,Kia,2020,18000,Petrol,Manual,First Owner,16.8,1497,115,5,1100000
+MG Hector Sharp,MG,2019,25000,Petrol,Manual,First Owner,13.96,1451,143,5,1150000
+Isuzu D-Max V-Cross,Isuzu,2017,65000,Diesel,Manual,Second Owner,12.4,2499,134,5,1100000
+Force Gurkha 4x4,Force,2015,85000,Diesel,Manual,Third Owner,13.8,2596,85,6,480000
+Mahindra XUV500 W8,Mahindra,2014,72000,Diesel,Manual,Second Owner,15.1,2179,140,7,580000
+Renault Duster RXZ,Renault,2016,58000,Diesel,Manual,First Owner,19.64,1461,85,5,520000
+Nissan Terrano XV,Nissan,2015,62000,Diesel,Manual,Second Owner,19.64,1461,85,5,450000
+Skoda Octavia Elegance,Skoda,2017,38000,Petrol,Automatic,First Owner,16.21,1798,180,5,1050000
+Audi Q3 2.0 TDI,Audi,2014,68000,Diesel,Automatic,Second Owner,17.01,1968,177,5,1250000
+Mercedes GLA 200d,Mercedes,2016,42000,Diesel,Automatic,First Owner,17.9,2143,136,5,1850000
+Jaguar F-Pace Pure,Jaguar,2019,22000,Diesel,Automatic,First Owner,13.8,1999,180,5,3800000
+Land Rover Range Rover Evoque,Land Rover,2015,48000,Diesel,Automatic,First Owner,12.56,1999,190,5,2800000
+Volvo S60 D4,Volvo,2016,35000,Diesel,Automatic,First Owner,18.5,1969,190,5,1950000
+Mini Countryman Cooper D,Mini,2013,55000,Diesel,Manual,Second Owner,20.63,1598,112,5,850000
+Jeep Wrangler Unlimited,Jeep,2016,38000,Petrol,Automatic,First Owner,12.1,3604,284,5,3200000
+Kia Sonet HTK Plus,Kia,2021,12000,Petrol,Manual,First Owner,18.4,998,83,5,850000
+MG ZS EV Excite,MG,2021,8000,Electric,Automatic,First Owner,419,0,143,5,1650000
+Tata Altroz XZ Plus,Tata,2020,22000,Petrol,Manual,First Owner,25.11,1199,86,5,650000
+Mahindra Thar LX,Mahindra,2021,15000,Diesel,Manual,First Owner,15.2,2184,130,4,1350000
+Maruti Ertiga VXI,Maruti,2022,8000,Petrol,Manual,First Owner,19.01,1462,103,7,950000
+Hyundai Venue SX,Hyundai,2023,5000,Petrol,Manual,First Owner,17.52,998,83,5,980000
+Toyota Glanza G,Toyota,2021,18000,Petrol,Manual,First Owner,22.35,1197,90,5,720000
+Honda WR-V VX,Honda,2019,35000,Petrol,Manual,First Owner,17.5,1199,90,5,780000
+Maruti Celerio VXI,Maruti,2020,28000,Petrol,Manual,Second Owner,23.1,998,68,5,420000
+Hyundai Santro Sportz,Hyundai,2019,42000,Petrol,Manual,Second Owner,20.3,1086,69,5,380000
+Tata Punch Creative,Tata,2022,12000,Petrol,Manual,First Owner,18.82,1199,86,5,680000
+Mahindra Bolero B6,Mahindra,2018,65000,Diesel,Manual,Second Owner,16.7,2523,63,7,520000
+Renault Triber RXZ,Renault,2020,32000,Petrol,Manual,First Owner,18.29,999,72,7,580000
+Nissan Magnite XV Turbo,Nissan,2022,15000,Petrol,Manual,First Owner,17.7,999,100,5,780000
+Ford Endeavour Titanium,Ford,2016,85000,Diesel,Automatic,First Owner,12.62,2198,158,7,1650000
+Volkswagen Tiguan Highline,Volkswagen,2018,48000,Diesel,Automatic,First Owner,16.23,1968,143,5,1850000
+Skoda Kushaq Style,Skoda,2022,18000,Petrol,Manual,First Owner,17.88,999,115,5,1280000
+Audi A6 2.0 TDI,Audi,2013,92000,Diesel,Automatic,Second Owner,15.24,1968,177,5,980000
+Mercedes E-Class E220d,Mercedes,2018,38000,Diesel,Automatic,First Owner,17.9,1950,194,5,3800000
+Jaguar XF Prestige,Jaguar,2017,42000,Diesel,Automatic,First Owner,14.02,1999,180,5,2400000
+Land Rover Defender,Land Rover,2022,8000,Diesel,Automatic,First Owner,11.4,2996,300,5,9500000
+Volvo XC90 D5,Volvo,2017,35000,Diesel,Automatic,First Owner,14.5,1969,225,7,3800000
